@@ -153,7 +153,7 @@ This implementation establishes the foundation for a transparent, immutable inno
 
 ## Repository
 
-GitHub Repository: https://github.com/uchewallace8/blockchain-based-employee-idea-submission-platform
+GitHub Repository: https://github.com/raviahbi4/blockchain-based-employee-idea-submission-platform
 
 ## Review Checklist
 
