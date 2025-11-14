@@ -62,7 +62,7 @@ Manages the automated allocation of rewards:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/vintageajoko/blockchain-based-employee-idea-submission-platform.git
+git clone https://github.com/raviahbi4/blockchain-based-employee-idea-submission-platform.git
 cd blockchain-based-employee-idea-submission-platform
 ```
 
@@ -177,8 +177,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Contact
 
 For questions, suggestions, or support:
-- GitHub Issues: [Create an issue](https://github.com/vintageajoko/blockchain-based-employee-idea-submission-platform/issues)
-- Project Maintainer: [@vintageajoko](https://github.com/vintageajoko)
+- GitHub Issues: [Create an issue](https://github.com/raviahbi4/blockchain-based-employee-idea-submission-platform/issues)
+- Project Maintainer: [@raviahbi4](https://github.com/raviahbi4)
 
 ## Acknowledgments
 
